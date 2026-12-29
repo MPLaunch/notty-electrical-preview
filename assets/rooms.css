@@ -1,0 +1,7 @@
+/* new builds page only: tap a room, see a real job */
+.planwrap{display:grid;gap:22px}.planbox{position:relative;aspect-ratio:88/79}
+.hot{position:absolute;padding:3px;text-decoration:none;-webkit-tap-highlight-color:transparent}.hot b{display:flex;align-items:center;justify-content:center;height:100%;padding:2px;text-align:center;background:#fff;border:1px solid #B9D3DE;border-radius:8px;font-weight:600;font-size:14px;line-height:1.15}.hot:hover b{background:#D9F2FB}.hot.on b{background:var(--blue);border-color:var(--blue);color:#1F2221}.hot.add b:after{content:"\2713";margin-left:5px;font-weight:700}
+.job figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}.job h3{margin-top:16px;font-size:22px}.job p{margin-top:4px;max-width:34em}.job .btn{margin-top:14px}.js .job:not(.on){display:none}.job+.job{margin-top:0}html:not(.js) .job{margin-bottom:28px}
+.job.nop{background:#fff;border:1px solid #B9D3DE;border-radius:18px;padding:24px}.job.nop h3{margin-top:0}
+.tray{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600;min-height:28px}
+@media(min-width:1080px){.planwrap{grid-template-columns:1fr 1fr;gap:20px 72px}.jobs{grid-column:2;grid-row:1/3}.job figure img{aspect-ratio:auto;height:400px}.hot b{font-size:16.5px}.hot{padding:4px}.planbox{align-self:start;width:100%;aspect-ratio:auto;height:480px}}
